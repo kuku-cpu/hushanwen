@@ -553,13 +553,16 @@
     <div class="min-h-[calc(100vh-65px)] px-6 sm:px-16 md:px-24 py-14 sm:py-24 flex flex-col items-center">
       <div class="w-full max-w-[1080px] space-y-12">
         <!-- Title & Discipline Block -->
-        <div data-case-content="" class="p-6 sm:p-8 rounded-3xl bg-white/[0.02] border border-white/10">
+        <div data-case-content="" class="relative p-6 sm:p-8 rounded-3xl bg-white/[0.02] border border-white/10">
           <div class="flex flex-wrap items-center gap-3 mb-4">
             <span id="cs-discipline" class="px-3 py-1 rounded-full bg-cyanNeon/15 border border-cyanNeon/40 font-mono text-[11px] text-cyanNeon tracking-[0.2em] uppercase">Amazon扩展坞</span>
           </div>
 
           <h1 id="cs-title" class="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl tracking-tight text-white leading-[1.03] uppercase mb-4">扩展坞 套图 A+</h1>
           <p id="cs-subtitle" class="text-lg sm:text-2xl text-white/65 font-light max-w-3xl"></p>
+          <div class="absolute -bottom-9 left-6 sm:left-8 w-fit font-mono text-white font-extrabold text-[11px] sm:text-sm tracking-wide uppercase bg-void/70 px-4 py-1 rounded-full whitespace-nowrap pointer-events-none" style="text-shadow: 0 0 6px rgba(255,255,255,0.35);">
+            点击图片放大 · 点击空白处任意位置退出 · 点击空白处退出
+          </div>
         </div>
 
         <!-- Hero Visual Frame -->
@@ -575,10 +578,6 @@
 
       </div>
 
-      <!-- Bottom Empty Exit Hint -->
-      <div class="mt-14 w-fit mx-auto font-mono text-white font-extrabold text-sm tracking-wide uppercase bg-void/70 px-4 py-1 rounded-full whitespace-nowrap pointer-events-none" style="text-shadow: 0 0 6px rgba(255,255,255,0.35);">
-        点击空白处任意位置退出 · 点击空白处退出
-      </div>
     </div>
   </section>
 
